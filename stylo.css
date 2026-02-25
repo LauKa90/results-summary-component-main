@@ -1,0 +1,193 @@
+
+body{
+    background-color: hsl(221, 100%, 96%);
+    display: flex;
+    flex-direction: column;
+    font-family: "Hanken Grotesk", sans-serif;
+    max-width: 700%;
+    width: 100%;
+    align-items: center;
+
+}
+.box{
+    display: flex;
+    max-width: 700px;
+    margin: 450px auto 0 ;
+    border-radius: 20px;
+    overflow: hidden;
+    background: white;
+}
+.reaction {
+    background: hsla(0, 81%, 87%, 0.444);
+    color: hsl(0, 100%, 67%);
+   
+}
+.memory{
+    background: hsla(39, 100%, 87%, 0.575);
+    color: hsl(39, 100%, 56%);
+}
+.verbal{
+    background:hsla(168, 95%, 92%, 0.581)  ;
+    color:hsl(166, 100%, 37%) ;
+
+}
+.visual{
+    background:hsla(233, 74%, 88%, 0.299) ;
+    color:hsl(234, 85%, 45%) ;
+
+}
+.total{
+    color: rgb(109, 107, 107);
+}
+.row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    margin-bottom: 15px ;
+    border-radius: 10px;
+}
+.left{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.rigth{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.score{
+    color: black;
+}
+
+.row img {
+    width: 20px;
+}
+.resultd{
+    width: 50%;
+    background: linear-gradient(
+        hsl(252, 100%, 67%),
+        hsl(241, 81%, 54%)
+    );
+    border-radius: 20px;
+    color: white;
+    text-align: center;
+    padding: 40px 30px;
+}
+.resultd h1{
+    color: hsl(241, 100%, 89%);
+    margin: 0 auto ;
+    font-size: 25px;
+}
+.resultd p{
+    color: hsl(241, 100%, 89%);
+    
+}
+
+.circle{
+    width: 200px;
+    height: 200px;
+    margin: 20px auto;
+    border-radius: 50%;
+    background: linear-gradient(
+        hsla(256, 72%, 46%, 1),
+        hsla(241, 72%, 46%, 0)
+    );
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.circle h2{
+    font-size: 70px;
+    color: white;
+    margin: 0;
+    padding: 0%; 
+}
+
+.circle p{
+    color: hsl(242, 28%, 75%);
+    margin: 0;
+}
+
+.summary{
+    width: 50%;
+    padding: 40px 30px;
+}
+.summary h2{
+    margin: 0 0 15px;
+    padding: 0 0 10px;
+}
+.summary button{
+    width: 100%;
+    padding: 15px;
+    border-radius: 30px;
+    border: none;
+    background: hsl(224, 30%, 27%);
+    color: white;
+    margin-top: 20px;
+    cursor: pointer;
+}
+button{
+    width: 100%;
+    padding: 15px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 30px;
+    background: hsl(224, 30%, 27%);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover{
+    background: linear-gradient(
+        hsl(252, 100%, 67%),
+        hsl(241, 81%, 54%)
+    );
+}
+.attribution{
+    margin: 20px ;
+     
+}
+@media (max-width: 650px) {
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    .box{
+        margin: 0;
+        border-radius: 0 0 20px 20px;
+        flex-direction: column;
+        max-width: 400%;
+        width: 100%;
+    }
+    .resultd{
+        border-radius: 0 0 20px 20px;
+        max-width: 500%;
+        width: 100%;
+        border-top: none;
+       }
+    
+       .summary{
+        width: 100%;
+        padding: 10px;
+        box-sizing: border-box;
+        margin: 10px auto;
+       }
+    .row{
+        width: 100%;
+        max-width: 100%;
+        margin: 10px 0;
+        
+    }
+    .ligth{
+       gap: 0;
+
+}
+    .attribution{
+        margin: 0;
+    }
+}
